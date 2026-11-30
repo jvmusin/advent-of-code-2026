@@ -3,14 +3,15 @@ import java.util.*
 
 class Day01 {
     companion object {
-        fun fin(sample: Boolean) = Scanner(FileReader(if (sample) "sample.txt" else "input.txt"))
+        private val day = Day01::class.simpleName
+        fun fin(sample: Boolean) = Scanner(FileReader(if (sample) "src/${day}_sample.txt" else "src/$day.txt"))
     }
 
     class Part1(sample: Boolean) {
         val fin = fin(sample)
 
         fun solve() {
-            
+
         }
     }
 
